@@ -1,0 +1,8 @@
+.nav{
+    background-color: bisque;
+    padding:12px;
+    display: flex;
+    gap:30 px;
+    
+    /*gap is not showing               */
+}

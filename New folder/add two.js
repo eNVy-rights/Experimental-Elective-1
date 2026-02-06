@@ -208,7 +208,105 @@ console.log(factorial(5));
 //npm node package manager
 //npx :node
 
-//date
+//date 31 jan
 //npx create -react-app <appname>
 //2nd way
 // npm create vite@latest
+//git remote add origin(nickname) "https://github.com/eNVy-rights/Experimental-Elective-1.git"
+
+
+
+////----------------------------------------------------------------------------------------------------------------------------totally ignore these next line just for view 
+//PS C:\Users\naman\Desktop\PE> gitinit
+// gitinit : The term 'gitinit' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spelling of the name, or if a 
+// path was included, verify that the path is correct and try again.
+// At line:1 char:1
+// + gitinit
+// + ~~~~~~~
+//     + CategoryInfo          : ObjectNotFound: (gitinit:String) [], CommandNotFoundException
+//     + FullyQualifiedErrorId : CommandNotFoundException
+ 
+// PS C:\Users\naman\Desktop\PE> git init 
+// Initialized empty Git repository in C:/Users/naman/Desktop/PE/.git/
+// PS C:\Users\naman\Desktop\PE> git add .
+// warning: in the working copy of 'vite-project/.gitignore', LF will be replaced by CRLF the next time Git touches it
+// warning: in the working copy of 'vite-project/README.md', LF will be replaced by CRLF the next time Git touches it
+// warning: in the working copy of 'vite-project/eslint.config.js', LF will be replaced by CRLF the next time Git touches it
+// warning: in the working copy of 'vite-project/index.html', LF will be replaced by CRLF the next time Git touches it
+// warning: in the working copy of 'vite-project/package-lock.json', LF will be replaced by CRLF the next time Git touches it
+// warning: in the working copy of 'vite-project/package.json', LF will be replaced by CRLF the next time Git touches it
+// warning: in the working copy of 'vite-project/src/App.css', LF will be replaced by CRLF the next time Git touches it
+// warning: in the working copy of 'vite-project/src/App.jsx', LF will be replaced by CRLF the next time Git touches it
+// warning: in the working copy of 'vite-project/src/index.css', LF will be replaced by CRLF the next time Git touches it
+// warning: in the working copy of 'vite-project/src/main.jsx', LF will be replaced by CRLF the next time Git touches it
+// warning: in the working copy of 'vite-project/vite.config.js', LF will be replaced by CRLF the next time Git touches it
+// PS C:\Users\naman\Desktop\PE> git status
+// On branch master
+
+// No commits yet
+
+// Changes to be committed:
+//   (use "git rm --cached <file>..." to unstage)
+//         new file:   New folder/add two.js
+//         new file:   vite-project/.gitignore
+//         new file:   vite-project/README.md
+//         new file:   vite-project/eslint.config.js
+//         new file:   vite-project/index.html
+//         new file:   vite-project/package-lock.json
+//         new file:   vite-project/package.json
+//         new file:   vite-project/public/vite.svg
+//         new file:   vite-project/src/App.css
+//         new file:   vite-project/src/App.jsx
+//         new file:   vite-project/src/assets/react.svg
+//         new file:   vite-project/src/index.css
+//         new file:   vite-project/src/main.jsx
+//         new file:   vite-project/vite.config.js
+
+// PS C:\Users\naman\Desktop\PE> git commit -m "Initial Commit"
+// [master (root-commit) 9cadb33] Initial Commit
+//  14 files changed, 3419 insertions(+)
+//  create mode 100644 New folder/add two.js
+//  create mode 100644 vite-project/.gitignore
+//  create mode 100644 vite-project/README.md
+//  create mode 100644 vite-project/eslint.config.js
+//  create mode 100644 vite-project/index.html
+//  create mode 100644 vite-project/package-lock.json
+//  create mode 100644 vite-project/package.json
+//  create mode 100644 vite-project/public/vite.svg
+//  create mode 100644 vite-project/src/App.css
+//  create mode 100644 vite-project/src/App.jsx
+//  create mode 100644 vite-project/src/assets/react.svg
+//  create mode 100644 vite-project/src/index.css
+//  create mode 100644 vite-project/src/main.jsx
+//  create mode 100644 vite-project/vite.config.js
+// PS C:\Users\naman\Desktop\PE> git branch -M main
+// PS C:\Users\naman\Desktop\PE> git remote add origin "https://github.com/eNVy-rights/Experimental-Elective-1.git"
+// PS C:\Users\naman\Desktop\PE> git push -u origin main
+// info: please complete authentication in your browser...
+// Enumerating objects: 21, done.
+// Counting objects: 100% (21/21), done.
+// Delta compression using up to 8 threads
+// Compressing objects: 100% (18/18), done.
+// Writing objects: 100% (21/21), 31.26 KiB | 571.00 KiB/s, done.
+// Total 21 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+// To https://github.com/eNVy-rights/Experimental-Elective-1.git
+//  * [new branch]      main -> main
+// branch 'main' set up to track 'origin/main'.
+// PS C:\Users\naman\Desktop\PE> 
+// ------------------------------------------------------------------
+//npm run dev--for vite
+//npm start for create-react-app
+
+//date 5 feb
+// in react there are two types of components functional and class components
+
+
+//int add(int a, int b ){
+// return a+b
+// }
+// add(10,20);
+
+
+
+//date 6 feb 
+//
